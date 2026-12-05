@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-04T02:07:39.321640+00:00",
+  "recorded_at": "2026-12-05T09:19:34.516289+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -21,10 +21,10 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "Mixed; S&P 500 closed at 7,405, Nasdaq rose 0.34%, Dow slipped 0.20%",
-      "source": "TradingKey / US Markets",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZUJDNkxFa3BWbGhQd2hiVnRNdjFFRmFCVzU4aUZhZFVoUGdHQjNITV9hY1FGMXc4UjF4RUR2V0lBVHJDUENvOEVBQmdIZy15ZG5WMy00aTFhV3BJNEJiYXNaTjZvYUVWeEVsell4ZTZQTE9ZOFJVX1NFbUhGVTkta0VkTTBWY0hnN1lVME1Ud0JfVW1uTk9OODJWNnRwTkxCQzVucFFnZi1pVzNwS0hhNWJPWW93blZpQkpVSFNJUFg0cTg0OUl0Y08tejZWN0NlY1E?oc=5",
-      "recorded_date": "December 4, 2026"
+      "value": "S&P 500 up 0.37% (above 7,400), Nasdaq up 0.53%, Dow flat",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlZxdERaU0p1cm12V3hYX2k4TnFOYm9zdzc0ZmJzTXBUMzBBR2s3TUJlZHZBRlFuVTRHZncyUGdnWFdrX1BCa3RSNEYwYzYyOHVhNXNRT3FUeEdibHBhU0JIdzRWX3UtN0ZkeUI2NWYxcjhuczRDTktCZXZ3cWFNZnVwVzJQSDFiSGZOaW11WTVsREZ3a2czSFVVZGkxOXZLcC1mOVEzUW14M25FSDl2Smx3?oc=5",
+      "recorded_date": "previous edition"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -33,22 +33,22 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "$92.00 - $96.30 / barrel",
-      "source": "CNBC TV18 / Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHZBRUdNYXVFMFVyVWtjdGhtV2dKTm5meFJZX09RVE5wdFd0S3lSV2hLWkRneUJoX3NmZUlla09hRzFHM3BEb0ZsYzJhNU5HN1kzVWpSdmM0UDlleEFEdGxUN2Y2bk5BWWNiMTNkU2FCd210R0YyUDzNqU2djeDItOXdnQURla0lReUFubC1TVkFlOXQ0b0owaDlVeWE5OHpXdFMwVnRJbi1nSXlCQjAyVVc2YTMySEFSUXdYNGVRVTNBa1N5dmU0UmUtMjJnQzRUbDRCWm9xRW85cDMzVDdZbzhuc1lhd2czdU1Z0gHwAUFVX3lxTE5JUE80em1uVEwzeTgweTRCTkhUcTdGX2FyQS1QaktYSFhZdHcxeXk5cUtaSi1RSHQ3M2lEYTJWdDRqa1M3MmVWa1gtOWZQUUdFb1BmdFg2dzRORDdUQXpVbjFZTTdveVMySW1La0k3WnR4R3pmYzFkY0tiX0tKQzFPZWFrM3RMSEcyNExDRVl6Zzh1WkZUWEVVQVFWWVllQ1hHX3RsdHpEZkVjZkVYYndIWDF1alhZSXlTc3pUM3R3YXhEeXo4Vk9Tb2U2MGoyTFBpLW1sb19WWUVpbTlVaHRKQzRmLTNqemRWTm5vY3lUOA?oc=5",
-      "recorded_date": "December 4, 2026"
+      "value": "$91.00+ per barrel",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUWlmVV9NWWFQbjd6cmpROGlqek44WnpEa0Facks1WmxIVnhCQU82d2lqUG94TG1GazVPWGg5bVVMdGJhQkloRWNnb19fUEZ3cE1xaUFrNVRQY1hBYUdRZzZGdFZuTnlUb3ZCQXlHd2RCdXg3T0N4cHpNTG1fUzFUNldtajE2M0JyV0w5QUlqV3dfVVItMEI4MHFYWFRqNF9JNFhHdlN0WkMyVkRYajNTVWtNcjRtWnB0ZT9PYllwQ3BzaUZySjFDWUQ4czdmczNQVnc1aXdTWENma2hndUktanFTT3BHOTNJeXB0ZExlVnA2UG1xdHM5NmE3R0ZYX1ZIRDNrYkg3TEs1MHdSNWN4SjdVQXNRaTMxY1V0dk0tOHVKT01jLVQ0dmU5UVZB?oc=5",
+      "recorded_date": "previous edition"
     },
     "gold": {
-      "value": "Holding gains on safe-haven demand; surged up to 3%",
-      "source": "CryptoRank",
-      "url": "https://news.google.com/rss/providers/843",
-      "recorded_date": "December 4, 2026"
+      "value": "Stabilizing around $3,500 after tumbling, MCX gold gained 1%",
+      "source": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OSUVScmNuVTZzb2xiZ2hscS1odkZKUlcyQ3FIbk8xWnBLQmgyWlJoNkk5bjNrRnMtQUlQQkdRcWlnZnl6UWhYcU5SQkpLcGNWS2FuTU9yYUdZVWtKQkJsZk4tdWlKbTgwcUVHQUgzVkJieWxTYWc",
+      "recorded_date": "previous edition"
     },
     "usd_inr": {
-      "value": "Consolidating near ₹93.92 resistance",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFY0WnNVcHllYXZlcFZaY21WQzBTX0tIOExWU1BiWU9JN2VENE12aWtXdkVWc1lOa3preVJQTFJpRXp4SHlqYWY1X2VmVzNpTkRKdXpXZWNkNDhCR0xKQUZudlllNEdqWVNHSWt2bmZNbUQ5TGpwWVFROFBYTm11TWJybk9jMDQ?oc=5",
-      "recorded_date": "December 4, 2026"
+      "value": "92.00",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZzZPLTNMbERpaEo1NU9FS3k1S3FTVllST2RGQWpubExPVU5FZWlzMkdmVzNKRUt4amVQX003eXVid21wMWxuM1Zicy1KRmFiTlF1SXZHR0RSbTRNVTFDR3hJWlc3c29NVkVPZjBad1FTXzluSWVvYWhkVkdOMjVyTHNJbFlSYVhDaVdfcUk3c19JTnRlNi1MLTAtSXlhN2JXMFhRV0Uwek5SWmdIVlFWanNua3FtY1pSTW5TZFFB0gHGAUFVX3lxTFA0MVVFQ1p5MnZjYm9BaEtwMDBxRWR3RGN0VXZJc3Z3UnZtYzN0X3ktSXQ5cW92bEFvTTFPYVVUQ3ZnREpXRjZlc3pHNmRNd3VYblBnQ3ZHdHNaU0xNeVkzYlBac2xaRXZlaFFPNTZZX1U4UjJwUFc0dElhZzNGSWZOVk5lMXU2ZVNhYWY3OW0yMktNdkZZS2FBSU05Yk8xRWp5RFVNLU9NbU4xa3NReFkyYTRIRU9tZnd4dDJ5bjFDbXpVYm92Zw?oc=5",
+      "recorded_date": "previous edition"
     },
     "us_10y": {
       "value": "Crashed to 3-week low following record Treasury selloff",
