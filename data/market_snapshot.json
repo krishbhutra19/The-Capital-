@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-06T09:00:38.358805+00:00",
+  "recorded_at": "2026-12-09T13:00:14.414165+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -33,22 +33,22 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "$91.00+ per barrel",
-      "source": "CNBC TV18 / Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHZBRUdNYXVFMFVyVWtjdGhtV2dKTm5meFJZX09RVE5wdFd0S3lSV2hLWkRneUJoX3NmZUlla09hRzFHM3BEb0ZsYzJhNU5HN1kzVWpSdmM0UDlleEFEdGxUN2Y2bk5BWWNiMTNkU2FCd210R0YyUDzNqU2djeDItOXdnQURla0lReUFubC1TVkFlOXQ0b0owaDlVeWE5OHpXdFMwVnRJbi1nSXlCQjAyVVc2YTMySEFSUXdYNGVRVTNBa1N5dmU0UmUtMjJnQzRUbDRCWm9xRW85cDMzVDdZbzhuc1lhd2czdU1Z0gHwAUFVX3lxTE5JUE80em1uVEwzeTgweTRCTkhUcTdGX2FyQS1QaktYSFhZdHcxeXk5cUtaSi1RSHQ3M2lEYTJWdDRqa1M3MmVWa1gtOWZQUUdFb1BmdFg2dzRORDdUQXpVbjFZTTdveVMySW1La0k3WnR4R3pmYzFkY0tiX0tKQzFPZWFrM3RMSEcyNExDRVl6Zzh1WkZUWEVVQVFWWVllQ1hHX3RsdHpEZkVjZkVYYndIWDF1alhZSXlTc3pUM3R3YXhEeXo4Vk9Tb2U2MGoyTFBpLW1sb19WWUVpbTlVaHRKQzRmLTNqemRWTm5vY3lUOA?oc=5",
-      "recorded_date": "previous edition"
+      "value": "$90.75",
+      "source": "Gold & Commodities",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekZWM0dhSTBnTGxXdnc3d0FjSnNmWEZOcWo2aVlUZGVwbkU0SHJuZjZ0amNvSVVsd2ZZdUtQLTNVZ2JDc0NmdWFhdjR2bW03VTU3c0hVNWVqTjI5MUd0SFdqSHNTNF9QT3VrbWlITG5NWlREVUpialJYYVJDTVp4MkhtOXQ4cmdQYkVWOVFBYVdBYm5vc2otRnVjeU83ZUFnTHcxQzl5dGhOWlJCd2M2cEdnb0xZR0ZEM3UyNVpn?oc=5",
+      "recorded_date": "December 10, 2026"
     },
     "gold": {
-      "value": "Stabilizing around $3,500 after tumbling, MCX gold gained 1%",
-      "source": "CryptoRank",
-      "url": "https://news.google.com/rss/providers/843",
-      "recorded_date": "previous edition"
+      "value": "$3,781.00",
+      "source": "Gold & Commodities",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnhoMGpBVVBTMDY2LWg5SF92cUpXWF9CRTJTR1IwaUd6WFlhbFBoTXBzZ3VPeHNSRi1YcVZibFdnb2xpbnBmZXRqb0FKWTZZaXVUSGw0ZDJFYlhoUFcxNzAzS2liRE5BcjJxTHZlUWNLdU1yVnFlWTc3RmRJU0Vrb21n?oc=5",
+      "recorded_date": "December 10, 2026"
     },
     "usd_inr": {
-      "value": "92.00",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFY0WnNVcHllYXZlcFZaY21WQzBTX0tIOExWU1BiWU9JN2VENE12aWtXdkVWc1lOa3preVJQTFJpRXp4SHlqYWY1X2VmVzNpTkRKdXpXZWNkNDhCR0xKQUZudlllNEdqWVNHSWt2bmZNbUQ5TGpwWVFROFBYTm11TWJybk9jMDQ?oc=5",
-      "recorded_date": "previous edition"
+      "value": "92.54",
+      "source": "USD INR",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0VtSGZBcDdYLWRGZFpkSk5mTUczYjF1Q0lXZ1FDTGRTdk9RbFdldmdpeERFeFVyNk84c1hBMXR1aUFhYk1UcFF5czhITTVpeGVLSFk4UlFnU190T0hMbEtoV1RfRlhUWTlucmRXU1djLTgyU0xSdzFZLU1NSWM5bGFjeDdtdTlVV3QybS1lYmNXcFZMeGJPbkpPcHkyejJ0eG1yYkxva1A0RU9jcTlDaldOd2RlVl9VWHfSAcABQVVfeXFMT0s2NDZWZXdvYU16bmhPTWItUEVjeGZuN3ZjT2liaTMtcVFRRlBVVXJxMDJHeG1zMGlsRjlnVXVVd1ZhRW9ZUnpQRFRoU01WcnRaYnJzT0ZsdUZ5YWlSYVpNOVBQS2dCbmRZeWhJUHFjT0pQLVNpblBILVVPSGJHaXBld3hSbzM1T1BzNzFfQzJ6YnFmVXV2NEFsMzVxdGtya0VIcTY2cjRKallCZzBJQ204STJpT1pUdmhLdjRyV2FN?oc=5",
+      "recorded_date": "December 10, 2026"
     },
     "us_10y": {
       "value": "Crashed to 3-week low following record Treasury selloff",
