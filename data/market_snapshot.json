@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-09T13:00:14.414165+00:00",
+  "recorded_at": "2026-12-10T15:33:24.335926+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -21,10 +21,10 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "S&P 500 up 0.37% (above 7,400), Nasdaq up 0.53%, Dow flat",
-      "source": "TradingKey / US Markets",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZUJDNkxFa3BWbGhQd2hiVnRNdjFFRmFCVzU4aUZhZFVoUGdHQjNITV9hY1FGMXc4UjF4RUR2V0lBVHJDUENvOEVBQmdIZy15ZG5WMy00aTFhV3BJNEJiYXNaTjZvYUVWeEVsell4ZTZQTE9ZOFJVX1NFbUhGVTkta0VkTTBWY0hnN1lVME1Ud0JfVW1uTk9OODJWNnRwTkxCQzVucFFnZi1pVzNwS0hhNWJPWW93blZpQkpVSFNJUFg0cTg0OUl0Y08tejZWN0NlY1E?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Dow drops up to 766 pts, S&P 500 down 0.85%, Nasdaq mixed post-Fed rate hike signals",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFl4LU5CV2YxbFN6X2VJYnp6Qnp3QlFhWk5xdlFEdW44bHNuYW1hdU5Uc0l4Qk9wYTJKdWJuSnkwMXUyOHdRUE9MM2NlQ1lzUUhTUTgwNm9mdWRTYWpDanc1SDlxU3VPRDhoWEJLdlRMdV9VZjk0RURiM2FkbUgwUFVjYnBfTWhJQ2lwdW5xN0FhSUVsT1lhZFRSOHZqY1NuQXJvVWd5N2xkLTJ4T3V5VDdJdw?oc=5",
+      "recorded_date": "December 11, 2026"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -33,22 +33,22 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "$90.75",
-      "source": "Gold & Commodities",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekZWM0dhSTBnTGxXdnc3d0FjSnNmWEZOcWo2aVlUZGVwbkU0SHJuZjZ0amNvSVVsd2ZZdUtQLTNVZ2JDc0NmdWFhdjR2bW03VTU3c0hVNWVqTjI5MUd0SFdqSHNTNF9QT3VrbWlITG5NWlREVUpialJYYVJDTVp4MkhtOXQ4cmdQYkVWOVFBYVdBYm5vc2otRnVjeU83ZUFnTHcxQzl5dGhOWlJCd2M2cEdnb0xZR0ZEM3UyNVpn?oc=5",
-      "recorded_date": "December 10, 2026"
+      "value": "WTI crude holds $80 support level",
+      "source": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGhHY1pVVnprbTAtNGcxQ3ZyWE9KamJGbkthb05TbG9kUVc4cjVRR011U3M5NkFjSWVCdmlyUk9IazlYTU0xR2E3ZThweEM1czhJeHF5MzZFcWZjMVByRmJFVDhNZzNYX1NwaGNoSDZMaWswRnV0ekptcEQ5Z3FwZTRrcWRvWklHY0dyTUtpNGhVZ1pXbWV0MjlkLTRlcU9TbGJhVjBYLVRzNnZ2SHdfWXF6Qlk?oc=5",
+      "recorded_date": "December 11, 2026"
     },
     "gold": {
-      "value": "$3,781.00",
-      "source": "Gold & Commodities",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnhoMGpBVVBTMDY2LWg5SF92cUpXWF9CRTJTR1IwaUd6WFlhbFBoTXBzZ3VPeHNSRi1YcVZibFdnb2xpbnBmZXRqb0FKWTZZaXVUSGw0ZDJFYlhoUFcxNzAzS2liRE5BcjJxTHZlUWNLdU1yVnFlWTc3RmRJU0Vrb21n?oc=5",
-      "recorded_date": "December 10, 2026"
+      "value": "Slips 1.1% on session; down 16% YTD in 2026",
+      "source": "PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONjhBaTBYVDdZbHJlQVNOUmRacEQ1RzdUNThSYktCVkZnZ3dsSW54b3ZPOHNUekV3QzRDWXM3ZF9wOXJIU3ZpdHN6eUs4Q3cxalB2MU1aemlTbUNYcVJWa3FkY09wNGs0dmM3VU9zNm9OZFNCbUUxVUtHaFc0ZmFsOTNYNWFfMlNoSmZQUzRnZ3dweG5OcnQzZmJOTE5YVVFF?oc=5",
+      "recorded_date": "December 11, 2026"
     },
     "usd_inr": {
-      "value": "92.54",
-      "source": "USD INR",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0VtSGZBcDdYLWRGZFpkSk5mTUczYjF1Q0lXZ1FDTGRTdk9RbFdldmdpeERFeFVyNk84c1hBMXR1aUFhYk1UcFF5czhITTVpeGVLSFk4UlFnU190T0hMbEtoV1RfRlhUWTlucmRXU1djLTgyU0xSdzFZLU1NSWM5bGFjeDdtdTlVV3QybS1lYmNXcFZMeGJPbkpPcHkyejJ0eG1yYkxva1A0RU9jcTlDaldOd2RlVl9VWHfSAcABQVVfeXFMT0s2NDZWZXdvYU16bmhPTWItUEVjeGZuN3ZjT2liaTMtcVFRRlBVVXJxMDJHeG1zMGlsRjlnVXVVd1ZhRW9ZUnpQRFRoU01WcnRaYnJzT0ZsdUZ5YWlSYVpNOVBQS2dCbmRZeWhJUHFjT0pQLVNpblBILVVPSGJHaXBld3hSbzM1T1BzNzFfQzJ6YnFmVXV2NEFsMzVxdGtya0VIcTY2cjRKallCZzBJQ204STJpT1pUdmhLdjRyV2FN?oc=5",
-      "recorded_date": "December 10, 2026"
+      "value": "USD/INR rebounds as rupee rally pauses; Oct BoP deficit at $21.1B",
+      "source": "VT Markets",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDExRWhxa0lac29sVWlFYTMtd09fV010M2hYYlhNUDJZLXFaNElZRS1CTWt1OEtDNDJSZmFjZ29YV0dZN0IwQkhZTE1KZVBqbDJmWkthUVB3eFhqQzl1TkhxWGpfcFdhYnpHbnpQWGdHWkZFQzNnYllBZnh3dmx3RVpPaFFORFpKLXFsV1d0MU03eVZxYjR1X3Q3Qm1EZDJSajJJX3RZWl9PRlVfSnhmRkNOVmpvMy1zejBIZw?oc=5",
+      "recorded_date": "December 11, 2026"
     },
     "us_10y": {
       "value": "Crashed to 3-week low following record Treasury selloff",
