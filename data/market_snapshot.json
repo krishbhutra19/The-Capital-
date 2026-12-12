@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-11T16:39:25.102938+00:00",
+  "recorded_at": "2026-12-12T15:43:25.632255+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -36,19 +36,19 @@
       "value": "Plunged sharply, testing $85 support as war premium faded.",
       "source": "FXEmpire",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3RwOGo1LURpNTNHR0dvSEdtb2g4eUVPVHp1VTdWczd3bWxTOFN3V3NrUDc5bURmSDVJUUJJWlpEZFp5LTVxS0cxYWY4YVlVWFZHQVg3YkRmTndORmpOVFpiS2VlLUFzeXZKVzQ4d1VqdmNvSVFXbjJET1VfY1ZPXzZ3T0NFU1RYekdNeXFNR0NjMlFsMllsNXVveVRJRk5OSFBDWU5NSUNrTVJISlRRWTN5cFRLd1lf?oc=5",
-      "recorded_date": "December 12, 2026"
+      "recorded_date": "previous edition"
     },
     "gold": {
       "value": "Fell despite global recovery; World Gold Council projects potential 20% rebound in 2027.",
       "source": "Asianet Newsable",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbDlqNGwxZWxEemZwUXNFZjI5ajNybkRibE5UUjlaNzJWTjdzNXVCSUl2NUxtU2dIbk52UHNLYnktb04wVGhDa2pienFfUUtsVzlJN3g5ZUFnMGExaDFxQ0NxZTVjc05KbEowTGNyc0xkQ01tUGFPNEoyamgyQ1NqMUM3X2FTNXVaNFZVWmVKeUttRVNSSTZrdllLY1MzYnkxUGQ5NjFjRlNaRlg1OGlYR3ppWXJsdkU0c0xzSTlNMTFpOHZsVlU5blVNVzBuSVpQcEItOURDX1hNVTdxZ1lPZUxVc0E4M1NUbWREZGF2NXl1TGZqTDMwZ1FUenNLUjU5RklXRmhDSdIBjAJBVV95cUxPdk9tTDB2ZnViajRFcms5dE1WMUc1X2xuOTVzc19JOEdlVXRiUmRITUo5M1BqeWNlaXJhUjJKWWlFNFBBOGpidEtPMXBjcXVkXzY1ZzhhWHFsV1hTNEZaWVRfM3REbDFQRmhFV3RtT0lWM1dDRnNEY3dXUjdQQTZNTlpCWWtrZW1sVGZSandyeU5ET2RZaHNPQXZZVkswUXBkZ0UxVkpqMy02T1F3b3hod04wNG5xTV9vWENuS08xdkUyM212QnRwbHZLUnZjTUdNVFphb0ZTQVRZcS15LTZISzBBVUVHZGxSUzBXMlhxQzIyZEJMaTJZZFdURGROb0x0UUNrUm1RbjdvSGpt?oc=5",
-      "recorded_date": "December 12, 2026"
+      "recorded_date": "previous edition"
     },
     "usd_inr": {
       "value": "92.51 (Rupee rose 22 paise against the US dollar on softer crude oil prices).",
       "source": "ThePrint",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNW9YMzRvSzR4eTRNMTF2VmcwMUlXZWtmaFdORlBOeTJpQzYyeXlkd09YQUUtVEJpVE5KZWhyNGdRX1E2NEE5LTI5cU5oRUdTdnNOUE5uRjViNzUxc3ZZUGdmNnphbTM3YTVmaHYzZXN1Wk1sbktyR2piQzVQLXl6clN6Q3JDR2pDQWRhQU91RGJGVXliYlhZc3F2V0xFcnFUVWNsaV82c1RrU3NzVkdCR9IBtgFBVV95cUxQU0dSdTAtRnVsbmRFOTJGQ3NxeUQ5SGJkdWw5WDhkWEtBZVI5YmJrSkM5U1hUcEJSa19GVFpXNl84OFBaUlVZdVNPa2xKZjZJMDh6YURXM2ZKSXNFZC1ZUndfR0E3TW1nZ0RHaVVwYng0MTJtSW1HTmNpUkxFcGJlMmRzTVpYOE10RkxReDZWZE5tV2Z1UE9VcVVvZDBLMlc4YnpSMlZiOGNZN3hoVndZSE5WeW5Gdw?oc=5",
-      "recorded_date": "December 12, 2026"
+      "recorded_date": "previous edition"
     },
     "us_10y": {
       "value": "Crashed to 3-week low following record Treasury selloff",
