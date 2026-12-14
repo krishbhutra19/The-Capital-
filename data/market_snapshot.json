@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-13T14:36:36.231417+00:00",
+  "recorded_at": "2026-12-14T15:56:20.970332+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
-      "value": "Below 25,900",
-      "source": "Moneycontrol",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWE1KQnRUeGRPSHVqenFJLXdid0pLaVlsczItUjlpcWxWdWlFYXd0UVYxb2NOYXlGRGZYamdRTlpad0pJNHZIdWtiUjk0a1JlV0d4ZnVWRUZKLTJaUzltZmNDRXpjVGdIX0F1a25MWGZrRWkyVzEwNDY5S1VUSjdLRkNoV1ljbGRNeC1XYnpVaWw4THFLTjVjSE5ETUh3Rl9nblFIRmsySnhWNURld1F6OE9hSi1ObkRlQ2FWTC1vQXdCZjlJRDZpSUtKZzJOc043TWdfOEhsVTZ1U0REbUY1Z0RxTEtJLVktM0hBaG1ldU83Y3dRd0HSAfYBQVVfeXFMTlhNSkJ0VHhkT0h1anpxSS13YndKS2lZbHMyLVI5aXFsVnVpRWF3dFFWMW9jTmF5RkRmWGpnUU5aWndKSTR2SHVrYlI5NGtSZVdHeGZ1VkVGSi0yWlM5bWZjQ0V6Y1RnSF9BdWtuTFhma0VpMlcxMDQ2OUtVVEo3S0ZDaFdZY2xkTXgtV2J6VWlsOExxS041Y0hORE1Id0ZfZ25RSEZrMkp4VjVEZXdRejhPYUotTm5EZUNhVkwtb0F3QmY5SUQ2aUlLSmcyTnNON01nXzhIbFU2dVNERG1GNWdEcUxLSS1ZLTNIQWhtZXVPN2N3UXdB",
-      "recorded_date": "previous edition"
+      "value": "25,931.50",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
+      "recorded_date": "December 15, 2026"
     },
     "sensex_previous_close": {
-      "value": "Down 300 pts from day's high",
-      "source": "Moneycontrol",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWE1KQnRUeGRPSHVqenFJLXdid0pLaVlsczItUjlpcWxWdWlFYXd0UVYxb2NOYXlGRGZYamdRTlpad0pJNHZIdWtiUjk0a1JlV0d4ZnVWRUZKLTJaUzltZmNDRXpjVGdIX0F1a25MWGZrRWkyVzEwNDY5S1VUSjdLRkNoV1ljbGRNeC1XYnpVaWw4THFLTjVjSE5ETUh3Rl9nblFIRmsySnhWNURld1F6OE9hSi1ObkRlQ2FWTC1vQXdCZjlJRDZpSUtKZzJOc043TWdfOEhsVTZ1U0REbUY1Z0RxTEtJLVktM0hBaG1ldU83Y3dRd0HSAfYBQVVfeXFMTlhNSkJ0VHhkT0h1anpxSS13YndKS2lZbHMyLVI5aXFsVnVpRWF3dFFWMW9jTmF5RkRmWGpnUU5aWndKSTR2SHVrYlI5NGtSZVdHeGZ1VkVGSi0yWlM5bWZjQ0V6Y1RnSF9BdWtuTFhma0VpMlcxMDQ2OUtVVEo3S0ZDaFdZY2xkTXgtV2J6VWlsOExxS041Y0hORE1Id0ZfZ25RSEZrMkp4VjVEZXdRejhPYUotTm5EZUNhVkwtb0F3QmY5SUQ2aUlLSmcyTnNON01nXzhIbFU2dVNERG1GNWdEcUxLSS1ZLTNIQWhtZXVPN2N3UXdB",
-      "recorded_date": "previous edition"
+      "value": "84,602.55",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
+      "recorded_date": "December 15, 2026"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -33,22 +33,22 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "Plunged sharply, testing $85 support as war premium faded.",
-      "source": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3RwOGo1LURpNTNHR0dvSEdtb2g4eUVPVHp1VTdWczd3bWxTOFN3V3NrUDc5bURmSDVJUUJJWlpEZFp5LTVxS0cxYWY4YVlVWFZHQVg3YkRmTndORmpOVFpiS2VlLUFzeXZKVzQ4d1VqdmNvSVFXbjJET1VfY1ZPXzZ3T0NFU1RYekdNeXFNR0NjMlFsMllsNXVveVRJRk5OSFBDWU5NSUNrTVJISlRRWTN5cFRLd1lf?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Holds above $85 ($85.00+ range) amid Middle East supply focus and surplus forecasts",
+      "source": "APAC Media",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzRUNXhPNWhRZl8zSDhVbXowOE5IUjNWV3ZGNWI0c05sdGpic25wTXRtQnJTaHNfMWNHdUdhTzFtTGw4YnVocUxxUXkwWm9LOVlxLXZEZTZmaFduNGIydFNFZWZ4c19fNjBkYkYyZGhNUFE5eFhPTDgzQVBsVnZOOWZ2MWlQUFB2Y1M4Zy1CQVFyUQ?oc=5",
+      "recorded_date": "December 15, 2026"
     },
     "gold": {
-      "value": "Fell despite global recovery; World Gold Council projects potential 20% rebound in 2027.",
-      "source": "Asianet Newsable",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbDlqNGwxZWxEemZwUXNFZjI5ajNybkRibE5UUjlaNzJWTjdzNXVCSUl2NUxtU2dIbk52UHNLYnktb04wVGhDa2pienFfUUtsVzlJN3g5ZUFnMGExaDFxQ0NxZTVjc05KbEowTGNyc0xkQ01tUGFPNEoyamgyQ1NqMUM3X2FTNXVaNFZVWmVKeUttRVNSSTZrdllLY1MzYnkxUGQ5NjFjRlNaRlg1OGlYR3ppWXJsdkU0c0xzSTlNMTFpOHZsVlU5blVNVzBuSVpQcEItOURDX1hNVTdxZ1lPZUxVc0E4M1NUbWREZGF2NXl1TGZqTDMwZ1FUenNLUjU5RklXRmhDSdIBjAJBVV95cUxPdk9tTDB2ZnViajRFcms5dE1WMUc1X2xuOTVzc19JOEdlVXRiUmRITUo5M1BqeWNlaXJhUjJKWWlFNFBBOGpidEtPMXBjcXVkXzY1ZzhhWHFsV1hTNEZaWVRfM3REbDFQRmhFV3RtT0lWM1dDRnNEY3dXUjdQQTZNTlpCWWtrZW1sVGZSandyeU5ET2RZaHNPQXZZVkswUXBkZ0UxVkpqMy02T1F3b3hod04wNG5xTV9vWENuS08xdkUyM212QnRwbHZLUnZjTUdNVFphb0ZTQVRZcS15LTZISzBBVUVHZGxSUzBXMlhxQzIyZEJMaTJZZFdURGROb0x0UUNrUm1RbjdvSGpt?oc=5",
-      "recorded_date": "previous edition"
+      "value": "₹1.27 Lakh per 10g (domestic); international forming a bottom around $3,500",
+      "source": "APAC Media",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3JneWhxQUVUUVdvVWZNQTNNbTdTQWtWNzFnNUVKRU91VDYtUHA1SEc5cFhFcHAtWWdiZlE5VkwyUWo4VDVaMmYweXVMZXN1Z0VYaVNUSmhwUllRM1dTbTk3cm5WeU1EYk12bDdPMnlmN3J6MUpjRHMxSjNSZ1VPVEdYQlBBYzhtVm1zU1FvZm1kU0hibjZ1aGxLMWZjUFVyVnVZ?oc=5",
+      "recorded_date": "December 15, 2026"
     },
     "usd_inr": {
-      "value": "92.51 (Rupee rose 22 paise against the US dollar on softer crude oil prices).",
-      "source": "ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNW9YMzRvSzR4eTRNMTF2VmcwMUlXZWtmaFdORlBOeTJpQzYyeXlkd09YQUUtVEJpVE5KZWhyNGdRX1E2NEE5LTI5cU5oRUdTdnNOUE5uRjViNzUxc3ZZUGdmNnphbTM3YTVmaHYzZXN1Wk1sbktyR2piQzVQLXl6clN6Q3JDR2pDQWRhQU91RGJGVXliYlhZc3F2V0xFcnFUVWNsaV82c1RrU3NzVkdCR9IBtgFBVV95cUxQU0dSdTAtRnVsbmRFOTJGQ3NxeUQ5SGJkdWw5WDhkWEtBZVI5YmJrSkM5U1hUcEJSa19GVFpXNl84OFBaUlVZdVNPa2xKZjZJMDh6YURXM2ZKSXNFZC1ZUndfR0E3TW1nZ0RHaVVwYng0MTJtSW1HTmNpUkxFcGJlMmRzTVpYOE10RkxReDZWZE5tV2Z1UE9VcVVvZDBLMlc4YnpSMlZiOGNZN3hoVndZSE5WeW5Gdw?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Closed at 9-month high for the Rupee, best-performing Asian currency",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSnR1YjVkZlNoQU85dTdyMWpkNkotNTlhdVl1cFA3UjI0X0ZkQWs1b1dzV0w1X3lzYVVPTkNndHlCN3VyVk1WNi1xbWxCQXF5U3FrV2ROdWYtelp0RWdYdzh2bEZad2QxRkQyZjZtX215OHYyR043MWdTSGlMREJqVUxBX2VENl9sRWNxQnprN29fcUdiSGVva1JMV1FZXzJtZ0VqQlVleEN0QU1pRmxkaFVfdnJtS3FLZEZwUy10SVhVd25aVlJMWWRJNFdLdDEtZ2hn0gHYAUFVX3lxTE9QdnZEOTJPM3VYV0g3NS1IbG8tODFSZWN6d01SNm9KR3JIOElVZzVncEV1SDQtSlhRQmI0ZjF2UVdXSHBBSHk5QXhRd3Brb19RVXNnemRIQWJkNmVTV0NBUTRuSGxVSHNLTEUzM0ludWRWbFltdkhxSEhNM2dUX0t0anBSU0tIa2Q4MHVDUm5pMUFDaXdSNnl3djR2ouvSgkwY21pbm1XUktTQzFnTm1IYl9kNDhUeVg4RUI1Fmw5MlR3RlRQNmJLN2VRSmZRTEZjZEtqR2VHdG5GN3Rqc2V4X2c4OWJMUEUyRTBfU1YyWGRUMHNINnVUMXU5UURWTC0zTnNVWlJlag?oc=5",
+      "recorded_date": "December 15, 2026"
     },
     "us_10y": {
       "value": "Crashed to 3-week low following record Treasury selloff",
