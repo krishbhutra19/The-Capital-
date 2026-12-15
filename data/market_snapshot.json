@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-14T15:56:20.970332+00:00",
+  "recorded_at": "2026-12-15T20:29:20.739207+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
       "value": "25,931.50",
       "source": "Dailyhunt",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
-      "recorded_date": "December 15, 2026"
+      "recorded_date": "previous edition"
     },
     "sensex_previous_close": {
       "value": "84,602.55",
       "source": "Dailyhunt",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
-      "recorded_date": "December 15, 2026"
+      "recorded_date": "previous edition"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -21,10 +21,10 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "Dow drops up to 766 pts, S&P 500 down 0.85%, Nasdaq mixed post-Fed rate hike signals",
-      "source": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFl4LU5CV2YxbFN6X2VJYnp6Qnp3QlFhWk5xdlFEdW44bHNuYW1hdU5Uc0l4Qk9wYTJKdWJuSnkwMXUyOHdRUE9MM2NlQ1lzUUhTUTgwNm9mdWRTYWpDanc1SDlxU3VPRDhoWEJLdlRMdV9VZjk0RURiM2FkbUgwUFVjYnBfTWhJQ2lwdW5xN0FhSUVsT1lhZFRSOHZqY1NuQXJvVWd5N2xkLTJ4T3V5VDdJdw?oc=5",
-      "recorded_date": "previous edition"
+      "value": "S&P 500 tumbles, Dow drops over 600 points, Nasdaq rises 0.77%",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com",
+      "recorded_date": "December 16, 2026"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -36,25 +36,25 @@
       "value": "Holds above $85 ($85.00+ range) amid Middle East supply focus and surplus forecasts",
       "source": "APAC Media",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzRUNXhPNWhRZl8zSDhVbXowOE5IUjNWV3ZGNWI0c05sdGpic25wTXRtQnJTaHNfMWNHdUdhTzFtTGw4YnVocUxxUXkwWm9LOVlxLXZEZTZmaFduNGIydFNFZWZ4c19fNjBkYkYyZGhNUFE5eFhPTDgzQVBsVnZOOWZ2MWlQUFB2Y1M4Zy1CQVFyUQ?oc=5",
-      "recorded_date": "December 15, 2026"
+      "recorded_date": "previous edition"
     },
     "gold": {
-      "value": "₹1.27 Lakh per 10g (domestic); international forming a bottom around $3,500",
-      "source": "APAC Media",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3JneWhxQUVUUVdvVWZNQTNNbTdTQWtWNzFnNUVKRU91VDYtUHA1SEc5cFhFcHAtWWdiZlE5VkwyUWo4VDVaMmYweXVMZXN1Z0VYaVNUSmhwUllRM1dTbTk3cm5WeU1EYk12bDdPMnlmN3J6MUpjRHMxSjNSZ1VPVEdYQlBBYzhtVm1zU1FvZm1kU0hibjZ1aGxLMWZjUFVyVnVZ?oc=5",
-      "recorded_date": "December 15, 2026"
+      "value": "$3,703 / XAU/USD",
+      "source": "TradingNEWS",
+      "url": "https://www.tradingnews.com",
+      "recorded_date": "December 16, 2026"
     },
     "usd_inr": {
       "value": "Closed at 9-month high for the Rupee, best-performing Asian currency",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSnR1YjVkZlNoQU85dTdyMWpkNkotNTlhdVl1cFA3UjI0X0ZkQWs1b1dzV0w1X3lzYVVPTkNndHlCN3VyVk1WNi1xbWxCQXF5U3FrV2ROdWYtelp0RWdYdzh2bEZad2QxRkQyZjZtX215OHYyR043MWdTSGlMREJqVUxBX2VENl9sRWNxQnprN29fcUdiSGVva1JMV1FZXzJtZ0VqQlVleEN0QU1pRmxkaFVfdnJtS3FLZEZwUy10SVhVd25aVlJMWWRJNFdLdDEtZ2hn0gHYAUFVX3lxTE9QdnZEOTJPM3VYV0g3NS1IbG8tODFSZWN6d01SNm9KR3JIOElVZzVncEV1SDQtSlhRQmI0ZjF2UVdXSHBBSHk5QXhRd3Brb19RVXNnemRIQWJkNmVTV0NBUTRuSGxVSHNLTEUzM0ludWRWbFltdkhxSEhNM2dUX0t0anBSU0tIa2Q4MHVDUm5pMUFDaXdSNnl3djR2ouvSgkwY21pbm1XUktTQzFnTm1IYl9kNDhUeVg4RUI1Fmw5MlR3RlRQNmJLN2VRSmZRTEZjZEtqR2VHdG5GN3Rqc2V4X2c4OWJMUEUyRTBfU1YyWGRUMHNINnVUMXU5UURWTC0zTnNVWlJlag?oc=5",
-      "recorded_date": "December 15, 2026"
+      "recorded_date": "previous edition"
     },
     "us_10y": {
-      "value": "Crashed to 3-week low following record Treasury selloff",
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOWhwUC1iOWQ1ZGRheUdtVTdSNHlhdU1yeFJtVTlfOHZ0QUFyZWN4eEhJRmJURFJwZm45UHVqZGdTVF90T1VVWUJNSFpEaGJmeGNPTm4yY3ZoSjlpSjl3aGJ3SnV5elZMZk9GYk11QUZDN1ZjS1FWOXAtZGlJeV92UnhoOW9NZ1h1TzF5WmJSRkNOaTVobEpTLW81ZGpxVkU3c1AxdldtNmRQR1lqYzhmQVY0YU1GUUEtM2dUa25sdFlJOXN1RDVDVmw1Qk1BOGdBSE9oMmx5NHYzSnpaTUZHU0JwNWh2M0HSAe4BQVVfeXFMUDBDY3RrX2ZkQXIxWUR3N00xS3E2bGp2RHRvcGdOUy1XRWVITmV3LTAxNDJMcDFzdVdTTXNFZU14VjhSdFA5OEhhZlg2WVE3Q1VrU1NGNnhnQTlqb0VBTnhmUmtxVXkzLUdZdEFIcm5YbGdFZE1xLWktUWl5SzU2VUlyY2tkNEliUmM5SW8xeGtGallJZW94eHNTcUFqeXhTYTlWaGpQeVpWaGZSRFZ6VFhodU01c01xaGxPenhqUzM4RHRsMUJpMml6ODE1ZHpFNUMzOGNLZmlKZEZGc2kzejB4X0RQVi1hRzVRN3hyZw",
-      "recorded_date": "previous edition"
+      "value": "US 10-yr yield dips",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
+      "recorded_date": "December 16, 2026"
     }
   }
 }
