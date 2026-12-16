@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-15T20:29:20.739207+00:00",
+  "recorded_at": "2026-12-16T12:38:29.272277+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
-      "value": "25,931.50",
-      "source": "Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
-      "recorded_date": "previous edition"
+      "value": "25,666.70 (Down dragged by IT and bank stocks)",
+      "source": "DT Next",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
+      "recorded_date": "December 17, 2026"
     },
     "sensex_previous_close": {
-      "value": "84,602.55",
-      "source": "Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZDNtdC1nQ2lEVlloWTRqY242ZktoVkk1Q2dqWWtncWxiR19jUHBXVXpvTWptZlNqcjRvWXF6MjFnLTdUU0xPNFJUUkFXRndHN3lIMjhLOWVCeVZtM2hBZVlCdGt1emlGWm5qNXdLVlhOTXRDMzgxOXJrRFlBRk1qRlBNazRnd3dTZE5VTFVXZXFTUjJORmhNUkhzNVdWOUZFQk9MemFySy1KYkNYRU0xX3VzbWxNWklRbDQ3YlFSVmZXUVY3Sld5U2w4SWlIal9tSENJQzBHNThsRDQ0WnAxYUpMVHJjTi03bVB0bnhuclRHb3VvQ01xWC1rNnAwT1Rt?oc=5",
-      "recorded_date": "previous edition"
+      "value": "79,880.00 (Down 922.59 points)",
+      "source": "DT Next",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
+      "recorded_date": "December 17, 2026"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -21,10 +21,10 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "S&P 500 tumbles, Dow drops over 600 points, Nasdaq rises 0.77%",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com",
-      "recorded_date": "December 16, 2026"
+      "value": "Futures up ~1%; Dow, S&P 500, and Nasdaq 100 futures rebound led by AI tech recovery",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEIyTmxwQWQxZnZRNFJXMXhRY0d2QjZveEVFRjI4bXB2X2tGTWdIM3lySDhkdmtSclRYZ3B5d0E5REU2MUdCazBGV2JLajJBMHc1V1BIT0Z3cGxXSmdzNjR2V2N5WmZIaGtKX2lZdEYxNVRuZ0FRb3JDQ1p0JnNYNw?oc=5",
+      "recorded_date": "December 17, 2026"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -33,28 +33,28 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "Holds above $85 ($85.00+ range) amid Middle East supply focus and surplus forecasts",
-      "source": "APAC Media",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzRUNXhPNWhRZl8zSDhVbXowOE5IUjNWV3ZGNWI0c05sdGpic25wTXRtQnJTaHNfMWNHdUdhTzFtTGw4YnVocUxxUXkwWm9LOVlxLXZEZTZmaFduNGIydFNFZWZ4c19fNjBkYkYyZGhNUFE5eFhPTDgzQVBsVnZOOWZ2MWlQUFB2Y1M4Zy1CQVFyUQ?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Hovering near 4-month lows amid global demand recalibration",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WXl5dHp2bmJMZl9MWnJfeXBaS0wxd0VjODNiX0FvWlN5TmZaa2VTOGxEWUZZU3V3OUFJZkZGekoyYndPdnh4dHE0blk0SWk4NGxpQk1yakpkaTdHOThCbWl1b1VzSWloMFlBTUdzSQ?oc=5",
+      "recorded_date": "December 17, 2026"
     },
     "gold": {
       "value": "$3,703 / XAU/USD",
       "source": "TradingNEWS",
       "url": "https://www.tradingnews.com",
-      "recorded_date": "December 16, 2026"
+      "recorded_date": "previous edition"
     },
     "usd_inr": {
-      "value": "Closed at 9-month high for the Rupee, best-performing Asian currency",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSnR1YjVkZlNoQU85dTdyMWpkNkotNTlhdVl1cFA3UjI0X0ZkQWs1b1dzV0w1X3lzYVVPTkNndHlCN3VyVk1WNi1xbWxCQXF5U3FrV2ROdWYtelp0RWdYdzh2bEZad2QxRkQyZjZtX215OHYyR043MWdTSGlMREJqVUxBX2VENl9sRWNxQnprN29fcUdiSGVva1JMV1FZXzJtZ0VqQlVleEN0QU1pRmxkaFVfdnJtS3FLZEZwUy10SVhVd25aVlJMWWRJNFdLdDEtZ2hn0gHYAUFVX3lxTE9QdnZEOTJPM3VYV0g3NS1IbG8tODFSZWN6d01SNm9KR3JIOElVZzVncEV1SDQtSlhRQmI0ZjF2UVdXSHBBSHk5QXhRd3Brb19RVXNnemRIQWJkNmVTV0NBUTRuSGxVSHNLTEUzM0ludWRWbFltdkhxSEhNM2dUX0t0anBSU0tIa2Q4MHVDUm5pMUFDaXdSNnl3djR2ouvSgkwY21pbm1XUktTQzFnTm1IYl9kNDhUeVg4RUI1Fmw5MlR3RlRQNmJLN2VRSmZRTEZjZEtqR2VHdG5GN3Rqc2V4X2c4OWJMUEUyRTBfU1YyWGRUMHNINnVUMXU5UURWTC0zTnNVWlJlag?oc=5",
-      "recorded_date": "previous edition"
+      "value": "92.11 (Rupee down 12 paise)",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPeUFPZzhGNnJYMXpRbXFfOWhaRnFFOUNaOFZWY1UxakI0a0QxWHhtOUQ5OWtLM1VXQkdVenpfNHdZM0Z5YjBIblpzS1pnSDZzT01yYlhoLTM3QVNEc0J3N0NuX01zWlhTSEV4SS1jeTNrS2NHYmxNMFd6YmxXSEhkX0syUlBSTkR6ZEFoRFdjdnVQay1HVjVxYkEtWDk4RlJZQkhmRmVXaXlNQWVfUTRkb3ZHOGk2WTJ4NHRka2tFZk5Pb0FJNnRYSVpqX2NxdlhZRk94SFQ3ZC0wRzRFTWh2Qld2Tk5nS2lEOWhxUXVBLThyU1dER3doeWEyOU9iamM4QTMxa3d5VVNvMmVNeFF4UUYwMC1nenFrVlRKclAxVzh0WjM3bk5ydzJxaXVlYVBIUVFndEprRTlreUHSAdcBQVVfeXFMTzh6S1FwZFZLU1dFMjZNM1RaSTJScjA4b2dUeWNiZTZqT3EzYkFOV082QXg1dExfMGVKNDJlUjlHYmk5UmExRTB5enlnYzZiMG04ZENvSnpIVGNlbHlvZkp6MGxqQ0RIemd0Z2kteGlPcVlHTUlrYlI3MFVjNGNPQjhFUlV4YmJhWVM2bjhOcDBjV3I4ZnNQNVVVMHdfWm5SN1BLV01fTWhBY0RkTEpzbjB5anVSY3NVNl9nMW5DVU95THpOdWtBOVpxMUVsazRaWllmTjRBNjQ?oc=5",
+      "recorded_date": "December 17, 2026"
     },
     "us_10y": {
       "value": "US 10-yr yield dips",
       "source": "Reuters",
       "url": "https://www.reuters.com",
-      "recorded_date": "December 16, 2026"
+      "recorded_date": "previous edition"
     }
   }
 }
