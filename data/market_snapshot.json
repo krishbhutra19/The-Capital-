@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-16T12:38:29.272277+00:00",
+  "recorded_at": "2026-12-17T07:31:00.520380+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
       "value": "25,666.70 (Down dragged by IT and bank stocks)",
       "source": "DT Next",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
-      "recorded_date": "December 17, 2026"
+      "recorded_date": "previous edition"
     },
     "sensex_previous_close": {
       "value": "79,880.00 (Down 922.59 points)",
       "source": "DT Next",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
-      "recorded_date": "December 17, 2026"
+      "recorded_date": "previous edition"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -24,7 +24,7 @@
       "value": "Futures up ~1%; Dow, S&P 500, and Nasdaq 100 futures rebound led by AI tech recovery",
       "source": "Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEIyTmxwQWQxZnZRNFJXMXhRY0d2QjZveEVFRjI4bXB2X2tGTWdIM3lySDhkdmtSclRYZ3B5d0E5REU2MUdCazBGV2JLajJBMHc1V1BIT0Z3cGxXSmdzNjR2V2N5WmZIaGtKX2lZdEYxNVRuZ0FRb3JDQ1p0JnNYNw?oc=5",
-      "recorded_date": "December 17, 2026"
+      "recorded_date": "previous edition"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -33,9 +33,9 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "Hovering near 4-month lows amid global demand recalibration",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WXl5dHp2bmJMZl9MWnJfeXBaS0wxd0VjODNiX0FvWlN5TmZaa2VTOGxEWUZZU3V3OUFJZkZGekoyYndPdnh4dHE0blk0SWk4NGxpQk1yakpkaTdHOThCbWl1b1VzSWloMFlBTUdzSQ?oc=5",
+      "value": "$88.00 / bbl (up 5.5% over two sessions)",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWVrOW44bzh2UF9lSGc1TWhiNWpyOTQ4b1BHREotTnA4REtVcjlqR25ldXd4X3RNTWlQcFZnb0dOLWU2dlN3Y0oyUGN6RElkNHNLNjl4S0xLLUh5bDJoVk1EYlI3c1NYMXE0TTAzVUhmeDdhSTNfQ3JJR3dhNVlHRjR4bnVTSnM?oc=5",
       "recorded_date": "December 17, 2026"
     },
     "gold": {
@@ -45,9 +45,9 @@
       "recorded_date": "previous edition"
     },
     "usd_inr": {
-      "value": "92.11 (Rupee down 12 paise)",
+      "value": "92.41 INR/USD",
       "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPeUFPZzhGNnJYMXpRbXFfOWhaRnFFOUNaOFZWY1UxakI0a0QxWHhtOUQ5OWtLM1VXQkdVenpfNHdZM0Z5YjBIblpzS1pnSDZzT01yYlhoLTM3QVNEc0J3N0NuX01zWlhTSEV4SS1jeTNrS2NHYmxNMFd6YmxXSEhkX0syUlBSTkR6ZEFoRFdjdnVQay1HVjVxYkEtWDk4RlJZQkhmRmVXaXlNQWVfUTRkb3ZHOGk2WTJ4NHRka2tFZk5Pb0FJNnRYSVpqX2NxdlhZRk94SFQ3ZC0wRzRFTWh2Qld2Tk5nS2lEOWhxUXVBLThyU1dER3doeWEyOU9iamM4QTMxa3d5VVNvMmVNeFF4UUYwMC1nenFrVlRKclAxVzh0WjM3bk5ydzJxaXVlYVBIUVFndEprRTlreUHSAdcBQVVfeXFMTzh6S1FwZFZLU1dFMjZNM1RaSTJScjA4b2dUeWNiZTZqT3EzYkFOV082QXg1dExfMGVKNDJlUjlHYmk5UmExRTB5enlnYzZiMG04ZENvSnpIVGNlbHlvZkp6MGxqQ0RIemd0Z2kteGlPcVlHTUlrYlI3MFVjNGNPQjhFUlV4YmJhWVM2bjhOcDBjV3I4ZnNQNVVVMHdfWm5SN1BLV01fTWhBY0RkTEpzbjB5anVSY3NVNl9nMW5DVU95THpOdWtBOVpxMUVsazRaWllmTjRBNjQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1hWcms5RVVQZmUtSjB6M3JPekcyNEp0aWd4aG5GaV9SNFNUZjg5SW5MZUN2N0QwMENvek1RYjBUNlJxQXJJbmJpYjlrejI5QVNXQlJ5OFZaWFdRZHRvWGFvTkFsZG44MElnSjMtM3o4dlhxOFFPemlMaUx4OHJ4cFRmVkh1ckVYTXpKSlZBaHZ0aDNiYjd3RGd4dlgxSjFxWDJlUU4wV1BBU016TEZBbFRMbW91WWwxQ0lDNkk5dVZ6M0xNV0pIUXJrblM0UUYzQ1RIWWJReGPSAd4BQVVfeXFMTTdpSkhod09MUVg5RkpXNDlZX0NOcFF1MWxGTlg3SXVINHd2a3JJZ01aOXdsSUdBNTFCSFN3ZWZ2NmUwOElfY3pmeW5wdE92UkVHYkZUeEwtcFB0Q0t6NmdlN0dxUVlSTGEweXNDNloyZVpTM1Zla2VSN08tbjZkRjJXbmFJLU9qQjBQaFlpZGp4M3FLc1B3RXh4Qm5fYlM3VzlreHlTUThubXVWdUVIN1lpVjVDeFJsWFB6Rm5VZXhLR2gyRlc1MkRUVmdRS3JFRzFNdll5eU43Q3BRVDVB?oc=5",
       "recorded_date": "December 17, 2026"
     },
     "us_10y": {
