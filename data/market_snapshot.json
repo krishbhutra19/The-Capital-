@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-17T07:31:00.520380+00:00",
+  "recorded_at": "2026-12-18T06:50:20.303164+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -36,7 +36,7 @@
       "value": "$88.00 / bbl (up 5.5% over two sessions)",
       "source": "Apa.az",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWVrOW44bzh2UF9lSGc1TWhiNWpyOTQ4b1BHREotTnA4REtVcjlqR25ldXd4X3RNTWlQcFZnb0dOLWU2dlN3Y0oyUGN6RElkNHNLNjl4S0xLLUh5bDJoVk1EYlI3c1NYMXE0TTAzVUhmeDdhSTNfQ3JJR3dhNVlHRjR4bnVTSnM?oc=5",
-      "recorded_date": "December 17, 2026"
+      "recorded_date": "previous edition"
     },
     "gold": {
       "value": "$3,703 / XAU/USD",
@@ -45,10 +45,10 @@
       "recorded_date": "previous edition"
     },
     "usd_inr": {
-      "value": "92.41 INR/USD",
+      "value": "92.15 (Rebounded 12 paise)",
       "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1hWcms5RVVQZmUtSjB6M3JPekcyNEp0aWd4aG5GaV9SNFNUZjg5SW5MZUN2N0QwMENvek1RYjBUNlJxQXJJbmJpYjlrejI5QVNXQlJ5OFZaWFdRZHRvWGFvTkFsZG44MElnSjMtM3o4dlhxOFFPemlMaUx4OHJ4cFRmVkh1ckVYTXpKSlZBaHZ0aDNiYjd3RGd4dlgxSjFxWDJlUU4wV1BBU016TEZBbFRMbW91WWwxQ0lDNkk5dVZ6M0xNV0pIUXJrblM0UUYzQ1RIWWJReGPSAd4BQVVfeXFMTTdpSkhod09MUVg5RkpXNDlZX0NOcFF1MWxGTlg3SXVINHd2a3JJZ01aOXdsSUdBNTFCSFN3ZWZ2NmUwOElfY3pmeW5wdE92UkVHYkZUeEwtcFB0Q0t6NmdlN0dxUVlSTGEweXNDNloyZVpTM1Zla2VSN08tbjZkRjJXbmFJLU9qQjBQaFlpZGp4M3FLc1B3RXh4Qm5fYlM3VzlreHlTUThubXVWdUVIN1lpVjVDeFJsWFB6Rm5VZXhLR2gyRlc1MkRUVmdRS3JFRzFNdll5eU43Q3BRVDVB?oc=5",
-      "recorded_date": "December 17, 2026"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlJOSTJZR3p4OVZ2b2FvNEw1S0lWbnl0c1FKVzR3blFOUUdaWklsOTVJQmh1Zm4zVElzQTExRjlSM1I1TDBETDl4cjNISDg2Z1d0RDZ0ZV91Z1JkUmJNOGR4LUlvbUNLNFVPbThhaTZxQ3dpaFROQ1R1V3haWWNnUWhoT0hLUERYNVZpcERmWWpXSjFOa2x3T3NUYXFoNHBsbHdXbTU5X2t2alowWXdEMld0cWxkVXZRTlpqY2ppakk5b3dnMkw2ZnhNbEhNVHdicjR3QWxfbjLSAd4BQVVfeXFMTnFwRXlYMXM4YUJ5WWE4Z1hhbkljUFpxMm1WbUZKbmY1FjdyZDVfRXlhMmg4WHZueHhlRGxFdkRGZWJUUnZpV1M5Y3BzTmx4aFNZZ3dPTFJxYTVXczFBT2ZEbDVzUVd2bk5ZNExKbEhDZW4zMktVSlJEY0xjLWdEblMyTXRDVndaUnA2ZmV6QURsNHRFdzE2bzVXZVA1M2VZY3F0N19GbGNnNlZBREMwNEJsSk90dFFKbjNMSloyenMya0ctTHBBQkw5UHozU29ia285bUFfb2NhRF9SdThB?oc=5",
+      "recorded_date": "December 18, 2026"
     },
     "us_10y": {
       "value": "US 10-yr yield dips",
