@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-18T06:50:20.303164+00:00",
+  "recorded_at": "2026-12-19T06:34:17.338945+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -48,7 +48,7 @@
       "value": "92.15 (Rebounded 12 paise)",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlJOSTJZR3p4OVZ2b2FvNEw1S0lWbnl0c1FKVzR3blFOUUdaWklsOTVJQmh1Zm4zVElzQTExRjlSM1I1TDBETDl4cjNISDg2Z1d0RDZ0ZV91Z1JkUmJNOGR4LUlvbUNLNFVPbThhaTZxQ3dpaFROQ1R1V3haWWNnUWhoT0hLUERYNVZpcERmWWpXSjFOa2x3T3NUYXFoNHBsbHdXbTU5X2t2alowWXdEMld0cWxkVXZRTlpqY2ppakk5b3dnMkw2ZnhNbEhNVHdicjR3QWxfbjLSAd4BQVVfeXFMTnFwRXlYMXM4YUJ5WWE4Z1hhbkljUFpxMm1WbUZKbmY1FjdyZDVfRXlhMmg4WHZueHhlRGxFdkRGZWJUUnZpV1M5Y3BzTmx4aFNZZ3dPTFJxYTVXczFBT2ZEbDVzUVd2bk5ZNExKbEhDZW4zMktVSlJEY0xjLWdEblMyTXRDVndaUnA2ZmV6QURsNHRFdzE2bzVXZVA1M2VZY3F0N19GbGNnNlZBREMwNEJsSk90dFFKbjNMSloyenMya0ctTHBBQkw5UHozU29ia285bUFfb2NhRF9SdThB?oc=5",
-      "recorded_date": "December 18, 2026"
+      "recorded_date": "previous edition"
     },
     "us_10y": {
       "value": "US 10-yr yield dips",
