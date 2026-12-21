@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-20T06:42:35.143061+00:00",
+  "recorded_at": "2026-12-21T07:27:28.687296+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
-      "value": "25,666.70 (Down dragged by IT and bank stocks)",
-      "source": "DT Next",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
-      "recorded_date": "previous edition"
+      "value": "25,560 (approx, Nifty trades below 25,600)",
+      "source": "The Economic Times / BFSI",
+      "url": "https://bfsi.economictimes.indiatimes.com/news/ambit/sensex-falls-over-300-points-in-early-deals-nifty-below-25600/116400000",
+      "recorded_date": "December 21, 2026"
     },
     "sensex_previous_close": {
-      "value": "79,880.00 (Down 922.59 points)",
-      "source": "DT Next",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzhTMFpQSXV1S2NCSER0dXNmSlhuelEteHdtV2VVaU5ab0h4RjdaYXNmb1g5NGdJd05Qcjlaa0ZkQ0VLdTRPUTF3UEZHcVktQS1xMTQ3V1NoTGQybE5fakFDMU1VbEw5cFlmUDBZdTZaNThkZjl1NEtpWG5GMjJxUHFIdWVEeU5BbTBRdTBIN3AxNUhqUG56UVlHemsxUUlmYVdiWjdoRVpmZ3AxY3ZF0gG8AUFVX3lxTE9iZzlwRklnend3WmdhaTdlT0d1SFVOMEJ5WUZ5V0daemVRNjItRDNUb1I5OEdCQmxrNmd3SFpKY29zNHQ2WThsdVBfcE9mdkFld092YUJHSEctV3g4TkJSQUNIWnZZQXQ1SlQxaWlaVnFCR0lLZ3BjRkdzSU5QX2RFMkVfTlVEOURlWl8xWGN3dmlGVUN5Z0JWeXpJaV9zYXJPYzExNlgxOEM5Z25aNzVNLXNhdDUyOGNBRlhn?oc=5",
-      "recorded_date": "previous edition"
+      "value": "83,700 (approx, Sensex falls over 300 points in early deals)",
+      "source": "The Economic Times / BFSI",
+      "url": "https://bfsi.economictimes.indiatimes.com/news/ambit/sensex-falls-over-300-points-in-early-deals-nifty-below-25600/116400000",
+      "recorded_date": "December 21, 2026"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -21,10 +21,10 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "Futures up ~1%; Dow, S&P 500, and Nasdaq 100 futures rebound led by AI tech recovery",
-      "source": "Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEIyTmxwQWQxZnZRNFJXMXhRY0d2QjZveEVFRjI4bXB2X2tGTWdIM3lySDhkdmtSclRYZ3B5d0E5REU2MUdCazBGV2JLajJBMHc1V1BIT0Z3cGxXSmdzNjR2V2N5WmZIaGtKX2lZdEYxNVRuZ0FRb3JDQ1p0JnNYNw?oc=5",
-      "recorded_date": "previous edition"
+      "value": "S&P 500 futures steady after 6% three-day surge",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPODIxdEFWYnFRRV9LMUR2VTlDOTlXd1Q5Nzk5VzVJRkVFNWYzamJmTS1rd3liNU1JZjN3eWVSQVcySENUa2dhVjMxeUpmRk9scEdkUmtEWk5FeWRBZ3Z6VVgtbnRsVHB0bGNTY3N1NmYxYktHU2NyeXRrcXZ5TlhHLU50cEFYVmJBanNnVlRUbVFVb3RnM0VRMV9teGljQms2OFRCWGFwUWZSWkljbmVuQmdWM1JYM0lCM1F0azdfdENxcFN1ZzhLekY0X1ZZd0g2dElLaU9iWU0zRlNpakJZeTdxeHU",
+      "recorded_date": "December 21, 2026"
     },
     "asian_markets": {
       "value": "Hang Seng up 2.07%, Nikkei rebounds 2.1%, Shanghai surges 3.7%, Kospi jumps 4%",
@@ -33,16 +33,16 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "$88.00 / bbl (up 5.5% over two sessions)",
-      "source": "Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWVrOW44bzh2UF9lSGc1TWhiNWpyOTQ4b1BHREotTnA4REtVcjlqR25ldXd4X3RNTWlQcFZnb0dOLWU2dlN3Y0oyUGN6RElkNHNLNjl4S0xLLUh5bDJoVk1EYlI3c1NYMXE0TTAzVUhmeDdhSTNfQ3JJR3dhNVlHRjR4bnVTSnM?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Surged above USD 90 per barrel (ranging near $88.68-$90+)",
+      "source": "Big News Network",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc3EyUWlLYm9DNHNwMlo3U0REX0RlZUpIaXBoeDlfREpCdjdSeW9KeG1yaUN5TlFtMk1OMGdSb1V6ZVVoS2dub21qRnEwTG9JcGVZbnVjSlM3bXlEckxHOF9oTDkzVktOVVRzdnAxVm5id3FDWGZNaDFFWVNEN0o4MHZLaWpqR1R2RDJxeGdlYi1KNU96RFZVLTRZOWF3Q0g0bzJubHhUUlFfM2M0QUE",
+      "recorded_date": "December 21, 2026"
     },
     "gold": {
-      "value": "$3,703 / XAU/USD",
-      "source": "TradingNEWS",
-      "url": "https://www.tradingnews.com",
-      "recorded_date": "previous edition"
+      "value": "₹1.25 Lakh per 10g / $3,669-$3,671 per ounce",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY3BuWV9FXzNuUVFUWFdZREFwX2FPWWZtczJCSE81U1BnR19rdXhrT0hubnB6R1RGRXFwZnl3Zmh4bWFuRVV1OXBYbzdtRjFUMXJ2dHA0djVRTXFfaEwzRHhQUDVKWmk3NnVHWDdFR3hWMXhOSGpTUGRlZHE5NktNejhhcUs2X3l0RHpja0lHalJVd090ZngxMjZ4QjBIc0NraV9ZeHRuSEgtWHZ2NkRHWC1VWlZ2amJzWlZ0X1VqZ3JEUDlSQkIwc25tZnQ4b2pIT3dNMWduQVhjSUg1YkhsRDhLM3RObjd5VTdmd1JWTHI4OUFjV0lNdlYteUd6ZDItM3dhMW9wWlNGazVoUC05UVNGZ0NpQUNwWHFDOUJCdVNLbXfSAagCQVVfeXFMUDVWcTF0NWctcDRyZ2hHSHlOUGlSbC1ENVgtSW5uQy1FX1ZoQWlzRXRPUUptVnRVNUlfY2hUdnh4RjJGYThsSlh0VC1hYVNycDhuFnVoNXV5SWtZN2NqaE1wUWlaTWJRVi13ekhJeTNyNzJlQ2lUZDZUc3JRS0JNYzdsbG5hVUZacHQ1VWJCUkV5SzhoOGV6UC1EbkthdjdfRjNIbTVReXdHTHZneGtJeUo2Z2RPcGVJekhjSkpYSy0yeElheDNMYWt5a3p0RWhEZmE3dTJ3MlZvMTU3TVlLYS1wMzA1a29PT1VLdmR3VDJISlVQYUV6U0E1WFgtWmNkaGNtNWQ4RTFiNElpOU5vTG0xdU9lY0ZXeWhhWU81YXplTXY4NEFqeTQ",
+      "recorded_date": "December 21, 2026"
     },
     "usd_inr": {
       "value": "92.15 (Rebounded 12 paise)",
