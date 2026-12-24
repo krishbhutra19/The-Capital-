@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-23T07:26:55.998092+00:00",
+  "recorded_at": "2026-12-24T07:33:48.480356+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -33,22 +33,22 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "Above USD 90",
-      "source": "cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGVkSHZ1ak1mblBmcWl0TG5tS1BMVUxOR2NtXzd0dE50OGt2YW1tZUlNQlI5c0ZpWTJlWEo2cExiVkRCMmJMeXJGc0lPN3lkOW8wWWl2SXI3NjNvY28zZUU4YlNuUGNTRVdTaUl6Q3RhVUtpTk1tcC1iUkNmN2JFZzlqaXVjMXJDTHFjc2Jra1pRVFdpX09GclU3YU5UWWprczF6cVpSaE9QTjhjbnFhLS15Z2IwV3RNelRKNW9jSENaajNTRk4xQUlpUy1kdmdDdlduQkNFcTE1WHNnY0hKStIB3wFBVV95cUxQUlVOQU5Xb0RmVnctNU9FR3B1Y1NXUmhZd0ZpWEt5cWk3dG84aDR4TUVDeHZUNmdkVEtyQWNvdk4xam5VbW45Q21WTHpWbVlFM2xQcVBhZTdZNHVQZ2I2MDR4X1k0SFdxa21MTTFhZUFlUVhKVDl0RXM1emtIZkljcFFVTExyNGlRM1NoWEtPR3hyQW1PbUM2MS1Oc1p4OWphSUtZMXFROHZxRFBZOXdpaE5nOGFJTWxHdDZHV3NsajBuNjRuZFBuZlphUVM0U1E0dU8wSEtzZEtURlEyLW5v?oc=5",
-      "recorded_date": "December 23, 2026"
+      "value": "Above $90/bbl (weighing on emerging currencies)",
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaHJwZDJQY2pYdm0wc2FSLWlnLUpFYVRzRGJwT3pyMmsxTC1HSzV4bGVyY3VXai1YOGhOVE01aEYtMWVVT3lqUW9iQkQ4Smc4RzQ3ZFE5UkIyT0tveWdCNmVfOTBKOHM4dTRQMTlQc2hXMUMtMXItVDhxbGttVER6V1VuckR6QW1MN1lUQm12V0tHWXM1Y1BfVzZQakVzYzF6SkRYbTBJZU1PM1l6bTdlb3FqbWZXcXdxc05acTBnbXBBOFRwOFpNVW9QaXpyS1REdUdfTUFNbGtpNTJJOVhfUDRERkM3VjQ1VEtHbw?oc=5",
+      "recorded_date": "December 24, 2026"
     },
     "gold": {
-      "value": "₹1,24,010 per 10g (Mumbai 24K)",
-      "source": "theopenpress.in",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CaTJpU1h4ZlBwZ2FQcGI1VmUwTGlMRnhjM1lLeVlHLWxndU5FelFxTElYdWllYjFQNnRaazlibm5rdTN5bDFBcGxTQV9KMXhhSXVMS0Vxc2t5YnJwRDFWSEdhamw1SU9vUnl0MGRCU0ZFbC11?oc=5",
-      "recorded_date": "December 23, 2026"
+      "value": "MCX Gold around Rs 1.25 lakh per 10g; global gold down over 16% in 2026",
+      "source": "The Economic Times / News18",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMnhRWTFtblpOU1kySWdzU1d3Qnh4TmNtOW9lLXVYUUNJaklOcHB1T3ZxQzVncVlXdlJlVmdvWVF4S2lHanNHbHdtUUp0aGxvLXRhSjhBdnZwazEzc1VGNTZkUGJYM19ZQTJlZ0tmanRZcDN1Tko5Y3FhT2pOa0VzRGlKS2h6MTRGTkE4TUpHTk0tQjMtcVdoaWJLaVNYOUJwc0Q4cmZEb2JlcUs1QVRxZGZlMW9BeEdKNHNSdnZSQWY5a2QyNFpQdDhrbFdnVy1LaTF6MG0zaEdFRGRBemU5bzFXdHJveEhYYWU3TGY0OERXdzh6RzVOOHVrTXV1WUtnWV9RTHRBTWl1b19iUjJVbDI5dGNDSFNwM3YxazZjNnViRnhEckd4bdIBrgJBVV95cUxNQ1o0OUtkUUt6Szc5T3FSSkFVVGotdWtZTU83TURJLVhWMEVfdjhIWmNfRGoyUGtPeVloVHJhNWttV1ZxcVVCbndPc3FVWUs1M0diNFRsQ3Y3N3BpRFFzU3pvQU5zeHN5cDRnMm9GRGZHMENHUVpXRVFGTjM1Ui1GeXFlSXg4MUg2VjY1VV9mcUFTbWZRZkZoWDBxQWtIZDFER3M2OXBGcWVvYTRVVHpZXy01OGw3djRwUzhrODJvbExScnZId3ZUOGNQMDNCdUQ4NVRFU1pRaVNLbGRSdk9UM2Y0cUZUNnhEYnlTUVlKRVJfdGZ6c1RhaUZQX0FKc1huRVJURHhqcDVhLTJiYUd2azg2UU1qc2s2N3NhamIwLXAwVzVFWmtJdEhOSGhuUQ?oc=5",
+      "recorded_date": "December 24, 2026"
     },
     "usd_inr": {
-      "value": "92.95",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjQybmc5Q1lVZ2N6ZjZWR1lWYWNEU25rR3ZxVnJVaTN2elFKMlBoVC1uYlRsWXBjWTR6TTR2bnhJV19nU1hmME1yQkcyaTd5bTZQOThuRm55aWdoMmJmLWFjTDA2akczRGxhQnZmTzh6VFB3X2xzVW1rUE0walktcG5vc1dGVUpmN0V0Qkt5MXgwdTlfX2M5QlpGQ2J2TkNpTXFyNExYSk9oVlN3TndubDRTYnoyUEZRcnpLZnF4WGk1ZTRpRV9ncDc0TEItVkk4Q2NYSHphUWRUTkhMbTdlazZaSTNBaUJ1YkRlc1FxYzJMUdIB9wFBVV95cUxORHMxTGFoUGtzWFVSUlZ0elJZdTlrZ2VEd0VjZjJUSG5lZFg3STdrOVlrbndaclJGcS1Pd1gxb1dRVjZHU05hTnAtZlRNQmgyaFMzM2ZCTWxjejBYUjBVb3BwWGk1QmFsS1NmbWttRS0tdWE5ZnZqeGRIN1ZRYjVaQ2F6SGllbHE0bFRVaUMwOEJYTk9iRThhRUxlMkpHZ3Y2VTJqenVvZ0pIczJlYXZVUXdWWTlrRjRUczVWbFFmZklRRHZ0UkZiX3hFcnZnUlhURUNrUFlRTERlT3RWZGN0MndINjF6S1VxYjQ3TnFTaVNKZlBhOGNB?oc=5",
-      "recorded_date": "December 23, 2026"
+      "value": "92.71 (Rupee gained 8 paise in early trade on cooling crude prices)",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTkYwYnhnbE9VWFZ4QnhWbXcydG93TmZITFBjWEw5OEowR0U1MC1Id0lmSkp0STZDZ0FQQ0JOVi01OE1sSWZYTGdMdEdVVkQ1eVFTSXV3Vi1KTWU0N3lZME9ib2MyNklnX2l2WmxxZ3FlN2tZOEZxSVFiNWlpOWFFYURlTW02djdkMHE2dmtwd09hTjlTZ1JlWnJkR0liaUR4aS1GMVQyb2JmejgzYnJZNUNYS1dBN2I0bmxrNzU3T3haaGU3TVdSbDV1MEhocnp6NXhpcnB2Z9IB3AFBVV95cUxPcVdoQ2hMMzZ0dmNWam1LMVIxY1o1WmpoXzBEUG1DSHY2SlRzLWg2RFltMHRXdUdlZlRTSEdJYlB1Z2t6SEFLUXZCaW1aRUwwTXMtbzFkejNyOElCS1pHR1pWZmx1NFFsZWlPaHluMHJNQUJmak4tUTRxdXhkd1pLeFRBUFhQTGNwV21tV0duQ1FVU2pyN0E5MG90clpjUXNFUE02NTFXZ05sa1J0VW0xalZkR2doUVVlSnJNT3kyeUVnQkEwamhjRTh3NWlOaWJhSmVCWWpxWE1BQXNr?oc=5",
+      "recorded_date": "December 24, 2026"
     },
     "us_10y": {
       "value": "US 10-yr yield dips",
