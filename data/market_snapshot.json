@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-25T07:47:23.971885+00:00",
+  "recorded_at": "2026-12-26T07:28:19.094027+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -36,19 +36,19 @@
       "value": "$91/bbl",
       "source": "Gold & Commodities",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdWlMbTI0aWpUZlVYajg3bFNpZzBsNm1nemtlT2p0engyRGxjalFKdTBKM2l2SXR6VzN6QVZ6ZzBPZVhBWjQwUXlkRlR2QmRUWDgtU0VCRkY5WGt2bEdJYU1GUTVBMU4xazlEUHhub3RBSUxMaDRfd01SS1R4N3FFMDh2NE1ZZHVvMko0YTE0Z3EzZDZKQzY4b01Jc3ozUmdJb25jbkhMQm5CWV94Q2VwNlRVaDZqaVFkRDVFT2owRGtQYzlUUEhYc3VBY25EdENPbDBCQXFwcVkweGJKQnBwR21qQ2ltLVRWb3NjOTVEeTZGbXJpaW1uYkhVeTNfdk1wMDZUMEVTY0NhQQ?oc=5",
-      "recorded_date": "December 25, 2026"
+      "recorded_date": "previous edition"
     },
     "gold": {
       "value": "₹1.25 lakh per 10g",
       "source": "Gold & Commodities",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdWlMbTI0aWpUZlVYajg3bFNpZzBsNm1nemtlT2p0engyRGxjalFKdTBKM2l2SXR6VzN6QVZ6ZzBPZVhBWjQwUXlkRlR2QmRUWDgtU0VCRkY5WGt2bEdJYU1GUTVBMU4xazlEUHhub3RBSUxMaDRfd01SS1R4N3FFMDh2NE1ZZHVvMko0YTE0Z3EzZDZKQzY4b01Jc3ozUmdJb25jbkhMQm5CWV94Q2VwNlRVaDZqaVFkRDVFT2owRGtQYzlUUEhYc3VBY25EdENPbDBCQXFwcVkweGJKQnBwR21qQ2ltLVRWb3NjOTVEeTZGbXJpaW1uYkhVeTNfdk1wMDZUMEVTY0NhQQ?oc=5",
-      "recorded_date": "December 25, 2026"
+      "recorded_date": "previous edition"
     },
     "usd_inr": {
       "value": "Projected to hover near 92-94/$",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2VjRENuazA3ZDdzZTFJck50VWgxeEVJYXA2bXF2bDB3S3VYdTBMYVJDYnJTTGhITmhodnBjZVFrOE12M19iM0dybFdtWFZoRk5WMDFXZkhJVGdHUkd3THRKUzU5dnBZc1h0dlV2OTR2VkwtVXRqSF93NS1ta3VBOW1LSDdTMGpCV2FVc3BneGZ3SlNjWlVFWFJfU3UtaXhpTks5MWwyVndjOERkNkdiZW9feG1QY3cyRDFtdkhFX1FhZ0450gHKAUFVX3lxTE1vNk9KRnJrQ0o2azN4a21tbjF1a2k0NzdKTlp3ZVFxZTVLT2ZCYVNOWTl2dnQ0YXFNTHNvZ1JaQ2NWSl9nbzZOZWdBQjNrUnpCZ2Q4NzgwbmN2RVVkdl9qVnVNSXpNU0w5UjVXVi1Gb3BiRWd0ZFJfdU5WNHRCQ3RpenF2RFBqOGZFN3pTRjlqMDE0Z181ZEZaWTB0bmMzVGQ3NlZqc3lqVEFQTEpwWDU0a2FfZy1kOWNnY3JFd1BiTVZGa2swSXV1UUE?oc=5",
-      "recorded_date": "December 25, 2026"
+      "recorded_date": "previous edition"
     },
     "us_10y": {
       "value": "US 10-yr yield dips",
