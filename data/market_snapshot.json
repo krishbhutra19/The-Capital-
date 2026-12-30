@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-29T08:30:53.194721+00:00",
+  "recorded_at": "2026-12-30T08:08:46.217445+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
-      "value": "25,200",
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORnk3VVA0bjY2Z18xVFdWb0RNS1labEhNb1l0Y0h3NnNsMURkb0Z6VXotSG0yX1dMYVBNbV91NGdySzNmT1FMbTQ5bVpsMzdlWjlMbUFOdmJfVkdyT3RxU1FMMkZyZkItX0p4S2I4cHVYVHFnazBhRE5ta2dzNVplRndUSTVOX1NFZEJSUHRzeV9hX2pTSlJiM2RqZUlWXzJTb1dlOFh2NmttT1ZBV3h0MV9iWVhVbkNudFpsNnhSakwydXJoN0xXR29VbXRKVEd0aFNGLVBIcUFqbXl6Z3hIVVhjS3doclAwMFRGN1N0VHMwV2_SAfsBQVVfeXFMTU9iU3dPOFYtcHFEU0dmU3ZtcHlIQ01XTGpmRC1mRzVLY3pneWN1RTZSQkxBYm9qQTdPS2FCcjl0Y2phc3dPeFNuSHRtRnVHOEx3MG5EZm9IcXZrNVJSVVJ6aFhuYlhLT2JjV0JpdVFnUm1zTmUzYklCbklLQTZSSlpTUXBGVDVIUUR1UUZGekZ3cUt3TUhjLTJoVE96U3BESmVQMWM2X2dhSC01TklTcHF0T0Z6azZkSTR0Rl9BMDJwTjZiX3F3Ni1Gc1ZBZzRZOE5NNXRZbjNYY2Z6emlVWXRkanZhVWZpZHRfcU5CVU5hRzE3ekdJVjdwMjg?oc=5",
-      "recorded_date": "December 29, 2026"
+      "value": "25,400 (reclaimed in early trading)",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkdXTU5VUTh0N1RRWHg1bGR2M0I0a0xocXlpbXpBREltUlExa1BMaDhnNGlkZlkyTnQ3U3U5N2hYWGV6cWh1U2kzQ3lyS0Jpb0JfMzBrQnBHbjQyOUJUN3RWbkU3bzZOanpLLXFOa2dJQXZSZ0ZhQTR2ZU00Q1NHUk1NWC11LXphcVVvNW9WN0VrQjRORTFJbDRpYTdvVWgwOU9xUmN3SkVRTEFIdEdzNEVyVWUxaEFJejNERVk5ZXJMeE1NTWQ0dElmTFk2enVrZEpVR0tKdDJUUHNEZU8zTVY1cFh4WE81QkVUYWk3cHUyQVJQRzd3UnJnR0l1Wk9OR0JIdA?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "sensex_previous_close": {
-      "value": "83,700 (approx, Sensex falls over 300 points in early deals)",
-      "source": "The Economic Times / BFSI",
-      "url": "https://bfsi.economictimes.indiatimes.com/news/ambit/sensex-falls-over-300-points-in-early-deals-nifty-below-25600/116400000",
-      "recorded_date": "previous edition"
+      "value": "Up 565 points in early trade",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkdXTU5VUTh0N1RRWHg1bGR2M0I0a0xocXlpbXpBREltUlExa1BMaDhnNGlkZlkyTnQ3U3U5N2hYWGV6cWh1U2kzQ3lyS0Jpb0JfMzBrQnBHbjQyOUJUN3RWbkU3bzZOanpLLXFOa2dJQXZSZ0ZhQTR2ZU00Q1NHUk1NWC11LXphcVVvNW9WN0VrQjRORTFJbDRpYTdvVWgwOU9xUmN3SkVRTEFIdEdzNEVyVWUxaEFJejNERVk5ZXJMeE1NTWQ0dElmTFk2enVrZEpVR0tKdDJUUHNEZU8zTVY1cFh4WE81QkVUYWk3cHUyQVJQRzd3UnJnR0l1Wk9OR0JIdA?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "gift_nifty": {
       "value": "Down 217 Points",
@@ -21,40 +21,40 @@
       "recorded_date": "previous edition"
     },
     "us_markets": {
-      "value": "S&P 500 futures steady after 6% three-day surge",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPODIxdEFWYnFRRV9LMUR2VTlDOTlXd1Q5Nzk5VzVJRkVFNWYzamJmTS1rd3liNU1JZjN3eWVSQVcySENUa2dhVjMxeUpmRk9scEdkUmtEWk5FeWRBZ3Z6VVgtbnRsVHB0bGNTY3N1NmYxYktHU2NyeXRrcXZ5TlhHLU50cEFYVmJBanNnVlRUbVFVb3RnM0VRMV9teGljQms2OFRCWGFwUWZSWkljbmVuQmdWM1JYM0lCM1F0azdfdENxcFN1ZzhLekY0X1ZZd0g2dElLaU9iWU0zRlNpakJZeTdxeHU",
-      "recorded_date": "previous edition"
+      "value": "Nasdaq 100 (QQQ) down 0.58%; US equities decline ahead of Fed minutes",
+      "source": "Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xZVZMVFpMYW1KQTZ4N3dVWi1lTmdqWGM4all5VWktUmhBZlYwSmprODMyWDQ3YXEzaTc4RWlrQkQxQTRGQndRWUcwSUxHUWdxS2JSaWhaaUpDLTZkdExVNlNoUXBaOHVFS0c5SXdjanhzZldqQ2lFUE1OWkY?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "asian_markets": {
-      "value": "Up on tech/chip rebound (Nikkei +1.4%, Taiex +2.4%)",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2FBWVdKeXZHRU41emRjZ1JyUjdnLWZ6MFdvSmVWNTFNTlMwLVBaRGFYQktsRGpPb0JFRVpWNFNoakhBbHhSVGxrLVpWcEFNb2NsQjZKSjRhckNTd0NtNkpuby1TT2V6MW0xYVBhWkZtWEtUWWRuTm92QTZvb3ltWkhlNmQ?oc=5",
-      "recorded_date": "December 29, 2026"
+      "value": "Hang Seng up 1.28%, KOSPI down 1.32%",
+      "source": "JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3BFYUJ1LTFCb0w0elhfSVlHMzlWRFNoTUxQNDdFVFlLNERkMl9YakVRLTkyYnMzWUNQZ0htMXBudnA0SEYxdnRuRUV6UGdpU2huVlRqblhydGZGZkMxSGl0NEpLLWtLbEVCa1p2eHF6a0ItUUMxWGIwZHE1QkI3Y01LODlEUm41SkVXVW03N2k5bXdCZkdScU1VVGJzS3hoSm5ZOGlqMGphVVFTbHpVSGVpaks4YzQ0SUktdU8zLWV5cFk?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "brent_crude": {
       "value": "$91.19",
       "source": "Investify",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeVN6VllnN2RoUmZuVFJQZXpTVkJhUVQxdWRNaU5tR0FURnJwS2ZheFN4bk9ySGtCQjJQcWxOeUs3Tlp1dkRKRzlMU1FBdVlRTXFERXJKSXNPMGVQckZ2RkZyX0hpVzg1Nm43eDQ1dmVhUUFLT0d0Qk15U1hXdUZFWXJnUUhkeFVWbzdVTGdkcklndVNWRUE0d21ZMVNxU2E1REdoekFMVjE1bHdmVG10bUplLWxudjJp?oc=5",
-      "recorded_date": "December 29, 2026"
+      "recorded_date": "previous edition"
     },
     "gold": {
-      "value": "Below $3,610",
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ010U3Z0V3Rwd2ZwSDRLZ2ZicGRWRXhDZmttQlE0cVdhWURYcjlnT1NMaXg2eDh6WHJNSld5VlowZjVaNkw2c2VsazBpUk1kb3ZUM3JKWXh6dHR5NFFEUTZvSHkxNnJfQWZBTTQwQ1pmcHk3c2JneW9rRVpFcFQ5Z1R3UThSYTg?oc=5",
-      "recorded_date": "December 29, 2026"
+      "value": "$3,565.00 / oz",
+      "source": "PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjlXMlJNUFU4djRPX0o1andQaGRmdU5ZckpqRmV4aW1EdkF1Nkh3Y0J5dnFQZ0h1ZXV2blUwa081X3NrZGFHYjRCVW13Y1JVMmtmdHY3eU5aUVROZkpOUkx6SW9aYmlXejdBY1R3ZFM5YnllNmYtSVVzbzhGYmlfUHpxX1dTYTJERDJkcHVSMzZjNF85WWJaTWZQRFFiMHNF?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "usd_inr": {
-      "value": "93.63",
-      "source": "cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWh5SVh6R1piUFR0OWlPRnl6N1VhdnhkWU43cUVTTFVwcUdHNXMzaHEwUGNIaURqOGQ2OWdlOG9ySFV3eWpFeDlfTDBJdS1pVFhrRTNjS05OT3RXeC1JclVlUllVYWs2YnNncU5Ocmh4SnI4Z0hoU2FtLU96eUgteXA4d3YzV2t2b0Zxc0JweGVVcTBLLTFfMG1PM2c1NDFUU0VWdE9LR1YyRk5zQjFZYnpQOUwtYy14VWxTS2tB0gG-AUFVX3lxTE45aHlJWHpHWmJQVHQ5aU9GeXo3VWF2eGRZTjdxRVNMVXBxR0c1czNocTBQY0hpRGo4ZDY5Z2U4b3JIVXd5akV4OV9MMEl1LWlUWGtFM2NLTk5PdFd4LUlyVWVSWVVhazZic2dxTk5yaHhKcjhnSGhTYW0tT3p5SC15cDh3djNXa3ZvRnFzQnB4ZVVxMEstMV8wbU8zZzU0MVRTRVZ0T0tHVjJGTnNCMVlielA5TC1jLXhVbFNLa0E?oc=5",
-      "recorded_date": "December 29, 2026"
+      "value": "93.65 (down 2 paise)",
+      "source": "Economic Times CFO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemJvR2RscXh0UnV2VlNILU1wQk1QQm96QVEzZnE0LUt4MW5tSncydWhpOG41bDE0Y1R6M1dfZ25EZVVpR18ybDBkamNRb1FDek5wd09PaTdGOVgzSnBFWGMtLWhpS256aTRqRE1TUElyck53N0YtMXpTeGxXcWVqS0VqVXZWdHlvbmpoN0VBZjhmNktrU05jRDlma0xUaVpGR205UGNuU2hzUl9teG56NGJ4TFlmbWPSAbwBQVVfeXFMT2Zmck93b2Iza1hoSEJnZE8wZW1Xb0N4eE44ajBXdVkzRXdrX3lMOE93Y2t4YVJQRFVXbkFSMWNibHdfZXJ3c2VnVU84bUVzYmk1S2lBN0FrWWxHT2VpYUVNdXdkZzRNUExMRFhkTFRlaFU2UVp4Zmhxb0d6UU9BMWtQYkJ0QVk2WTNPa0JJSWh2U0pEUnBLcU5EN3hPRnhiMFYyUjBGNk9rZ2UydEZnLTVNbkJtbDRPLUh1Ums?oc=5",
+      "recorded_date": "December 30, 2026"
     },
     "us_10y": {
-      "value": "US 10-yr yield dips",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "recorded_date": "previous edition"
+      "value": "5.06%",
+      "source": "JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEFScm1yREptNzFRVV9oWXhnZGxKSjkxREtaamxuTHBsSGVCMVJ0Y3k1T2IyZUVNOXh1Z1pLV1I1SUxfbm45dTUwVnA1dW0tSURNdU5ZR3gyaW9YVUVFWUQzYVhkOVFSVzhzanlQcjY3c0dnbU1iSmd6S0lKUW1kZGw0TGpPN1Jfc3MwNXMxZ1o3cG41Ulg5NUYzRHRUVTJHOVFN?oc=5",
+      "recorded_date": "December 30, 2026"
     }
   }
 }
