@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-31T08:06:13.369649+00:00",
+  "recorded_at": "2027-01-01T08:39:50.058664+00:00",
   "recorded_note": "Seeded from the last valid market observations for the October 4, 2026 weekend edition.",
   "metrics": {
     "nifty_previous_close": {
@@ -15,16 +15,16 @@
       "recorded_date": "previous edition"
     },
     "gift_nifty": {
-      "value": "Down 217 Points",
-      "source": "JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGhudUt6RHNXU1Zld1N6SU83b2dHdVNPaGVyN093bWpOOWtiWHhYeTVsYTNMQWR6NVE1RFBpejJEcXM5ZVpHN1Z0SER2eEJCaTd2THN2MmNYcXJSTjF0cE9EOEFJWnRnTWQwNTkyS1pFeFlZb1F0VjFyS0s3LTRTVDFQUzdBLU0?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Futures signal weak open following 7% crude oil price surge",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaXhRTEFSeHp3dURQR1lwMkgyWkdNMGl4dmY0c1luN3lST2xzdXgyV3hhd3VfRFpyOXhFd1pTdFRGZ0VRZG9ac3NwSENTRVYtVFNpNWdDNVJQZ0QzaFpEM2VrU1RyUG1wQkllYUhmbTNCNFQ3ZmhwQWdhVDIwQkRUUnRJQUI2aWVEakVyTVNsWXNkVmlaM01tSTc4SGNFRVJHU2JzYjdwQ1BIYjNnTXJkVWVzTmZXWnRLRDRnVTB3MEVDdnZuY1VTUURQUEtfdGNYNkxMR3NoU1RDTHpuU3F1Mm1nak5aczVqQjlsT3prdVdSR3A5N2ZvY05VUm0zYzVRLUNfTERSVlNRNjRIYVpRSDVqSHlOeW1qSDM2TG9Uczhmdw?oc=5",
+      "recorded_date": "January 1, 2027"
     },
     "us_markets": {
-      "value": "Nasdaq 100 (QQQ) down 0.58%; US equities decline ahead of Fed minutes",
-      "source": "Gotrade",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xZVZMVFpMYW1KQTZ4N3dVWi1lTmdqWGM4all5VWktUmhBZlYwSmprODMyWDQ3YXEzaTc4RWlrQkQxQTRGQndRWUcwSUxHUWdxS2JSaWhaaUpDLTZkdExVNlNoUXBaOHVFS0c5SXdjanhzZldqQ2lFUE1OWkY?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Four-day losing streak to end 2026; Nvidia -28%, Apple +24%",
+      "source": "CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMFhzWlBuWXgyZnN3M3RPQUVGM3lXT3F0aTh5WURiU0lpZ2FObjY2b1ZWUEhnVjRFd1RiYURCSDlIZi1maFZsV3FzU2VNRmZIdWNfJnY3VGFHeXdlRy0yLThaSEhVbw?oc=5",
+      "recorded_date": "January 1, 2027"
     },
     "asian_markets": {
       "value": "Hang Seng up 1.28%, KOSPI down 1.32%",
@@ -33,28 +33,28 @@
       "recorded_date": "previous edition"
     },
     "brent_crude": {
-      "value": "$91.19",
-      "source": "Investify",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeVN6VllnN2RoUmZuVFJQZXpTVkJhUVQxdWRNaU5tR0FURnJwS2ZheFN4bk9ySGtCQjJQcWxOeUs3Tlp1dkRKRzlMU1FBdVlRTXFERXJKSXNPMGVQckZ2RkZyX0hpVzg1Nm43eDQ1dmVhUUFLT0d0Qk15U1hXdUZFWXJnUUhkeFVWbzdVTGdkcklndVNWRUE0d21ZMVNxU2E1REdoekFMVjE1bHdmVG10bUplLWxudjJp?oc=5",
-      "recorded_date": "previous edition"
+      "value": "Up 6.5% to 7% on Middle East geopolitical escalation",
+      "source": "JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWd5V282RlBCbEJmWm9KQWFRaHBmXzJ5VThtaGZkUzM5cF8wa0FYX2ZzS29qZW1NSHhyakdudWZNcC05V3VjUHZuMmxaWllDUUp5NnNCSjhIS1B1ZldudGx3eGpHSXJrY3M4VUZOa190UXBDc1dPUHk2dlhWZjhFZlh0Zk9DMWtHU3RfU3VscHRwQl9SeEttRGV5Z19XQQ?oc=5",
+      "recorded_date": "January 1, 2027"
     },
     "gold": {
-      "value": "Plunged 18% in 2026, heading for its biggest annual loss since 2013",
-      "source": "Times Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPalF4TEJQZXEwZzMybGZMOXRkSlhEczVXS0hmQmFpZ0Z5MFZsZ1I2cDlxT0UxYThYZ2RvelhlemR1c0xjN3BJUmMzcjFEMERUZXJuV2ppYUVSdVcxVVJvUUNsNHB4al9YR2dpT210d2RCOUZ5VFVEcWdjZWRTZFB2SllHSHdpeGtZYXJGV1otOEdCMDZBdjAtYTNHNjhXOTg?oc=5",
-      "recorded_date": "December 31, 2026"
+      "value": "MCX Gold up Rs 1,200/10g; Silver up Rs 5,000/kg over two sessions",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcFhvd3RseWVhc01KMTJjSjZYbUI4MktfZTZfRlhzaTVpaXZxbFZaeXF2c1dQWUxseXFyUzZJc1QxbHQ1X2dkblU4aFhnNWpJb1NTb25tb1k3azNoS0tUd04zREI1MmtNUjZ2d3BWWXdhTDFDZmljUlRHU2ZQVWNkdnlXMHJIRGtIeHpCMllJTk8tb29ydWYyY1h1clY3WjhScHVKdVhYVzRPVkw4ZWMySVdqaXh1UWlGdENRMXJKLU1Id1lKVUtuOVdUbUJJS19rSmNrWmhXdjJMTE11UlB4MkR4RGF6aThHVHJyX20taElWUlBQRTVEel9GTjRCbUJaMUxTX2pvWVZuVEFWcW9PT203aE5fRnMy0gGeAkFVX3lxTFB1NGxBVjhJNEFKRkd6RDZocWtJUW15Ul_5alYxTmR1b181Ti1oNGZBWmtpZnhZTmF3MkRUz1RTcXl6UjR2VGo4NGwwSFgySnBaVnVucWpFcS1jREJqR1RoYXQyVVNMbFNBbGd1LUFVWF9ZWlZNTTVtX0hzZTNUYWNISUl1a0VITFA3Yl9PZkRtb180ZFkyb29BbUpQYlo5d0c1LURvTVRUdGNWVzdSckN4NjdhSFY1ekViMURJbzhEWlphTnctaFdwQ3NYdEFYT0p3amRVd2pDVlluRjU2bmtlcktCc1g2QllTZVRhT3RHYXU5LWxSQmJGMVplQWpZZmdudENsQWNBVlhJVUpRV0tCZUtic3BzQ3VXbEwxN1E?oc=5",
+      "recorded_date": "January 1, 2027"
     },
     "usd_inr": {
-      "value": "93.85 (rupee hit a 6-week low, falling 14 paise)",
+      "value": "93.90 (INR tumbled 44 paise on crude shock)",
       "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbW9UQzM0RmljcG5tSUR4czRoSW1LbFhLbnU2LWJ2bU5leG5DcV9Ic2g5OV9LaVFrMlhrLTBGYmlqUVduUnRLN25kWXhFc0M0Q1F3bmNPY0RnZ1liWWtBY045ZlBXdVNILWZrRHkyQU5rcWtTTTEzUDNVZVR5UnViN3ZqOHlRcVpwMlBLdV9OUTFuZzVFbWF4NGNJVU1TYXZoQTRpbWdEREl2akxWUGdrcVFuTDY3cFNQVHdMYmtGZm54em1ZMVRLWUJ0OGRVdnJjY0JzQ0UwRGNxc1NhS2RPa1FfdS0zUUNHMENCay1HWEZScXoyUWl1R1lhcEVVUdIBgwJBVV95cUxQTUtWajJUeHNFOWNMTWRlNldvYURGcHdWRUNOOEFUVnF6dVlrWUpFWEozQXlnT2JvOXgxRDNBNWI4eHF1WU9DMkNfanpXZDkxYUt1TzhReW1SVC1leVpxVE56Vzl3V25aQTFISWNDNHdhczhuTUhtY3RMclRDTktSd1dDcHcwaThnQU1pc05tRjU4OV95M2lYOXRJdl8weHhQLWU3eHBHblFSa3hSNTBEMUhNVzZMb2EzZTQ5ZDhCLVNxbDZTSC16LVpod2UtS2U1YUxvYkVyYnRkQWt4X25aR0lrdUhCWEdXNFJ5QnB3STY0aHlIeExNVm1DNFZYazFSMFFB?oc=5",
-      "recorded_date": "December 31, 2026"
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQVJGUG9jZVkxaWJ1dlpvNFVETVZfS2dScm5IUFdmWUJXRkxydkRyUWc3M0ZTc3Y1UWRGbUgtM1k5UnFHNXBnRnBMN01yaFpVMjN2UWdxUG1vZ0lyOW4ydXRyR3JGa0l0TDVVS0EVOGnUF_fZWdvM2hsZDFkam5neERUN2RhY3M1dUtSeW5JY2JvYUxERUVlY2xCdE10UVdCbmhaRmJ5RGdPWFJ1TGx1WGZyRllqSXktTklkdkNBTTFvWlJkQ0N2SnRGU1ZkQkpQSEJ1WXVHZU9WU3UyOC1kYlRTbktseGJLdzBNa2dycFVTN01MaTQxdG4tbFREYTFwUk9XVWdDNUZ0Z9IBjwJBVV95cUxNVEhBanU5YjA5YXAteUVObnpFT1hTS1dFUXd2SDBVWDF2OXNCM05QTkE0aU1yTVd2aFQ0WHdkcmk3VnFtaE1TQmNGSkg3TC1ibVZWRDJRQUJmNXhJWXM5NXpKai1UR19KLUtTeUloTHUtbE9mREtVS1A4eGJBTjhuTzJaVkZPbHA5aHFmRzFlTmNoQTZjbjVTLVVMb2pHdvJhYlUwUUN3SEJXSzdWcnNRbURQUWVkdV9BYW9EdFBGbmxCQmV3LUt4ekpqMVI1cG8yNmg1M2EzeE1IazFEbTl1Qi1zaHdUUXluWDB6eFdTaWtvd1lZYnJQaVp4Y0REa1QwdEFrdm1GVWJ6SDhnc2Rj?oc=5",
+      "recorded_date": "January 1, 2027"
     },
     "us_10y": {
       "value": "Nears first year-end above 5% since 2001",
       "source": "JournalArta",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDI2WWZQOERyX2U1M1JnazlFdk5yV1hpMGdEQWFlQWc5cGgwaDRyQ3EydEpLS1hfWVhMTk5UNFlzUFZOSUw3YTVFaUtBTWQyUElYSXBLQVo4QTZsS3Q1TFJrLXBNVXNPd2NjcUh1c3c4bVZ2WTR0NlRUanI2UE5FX0pZOXZDN0kzVEptR2pMUXRGQTZSaG1MWkpzazl6UVdyQU1hRDVHeXUxX0x3ZTJJVVZ3MGFOM3c?oc=5",
-      "recorded_date": "December 31, 2026"
+      "recorded_date": "previous edition"
     }
   }
 }
